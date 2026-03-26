@@ -1,0 +1,14 @@
+{
+  "name": "aurapop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Social media monitoring OpenClaw skill",
+  "scripts": {
+    "dev": "cd packages/dashboard && npm run dev",
+    "build": "cd packages/dashboard && npm run build",
+    "scrape": "npx tsx packages/core/src/cli.ts scrape",
+    "report": "npx tsx packages/core/src/cli.ts report",
+    "setup": "npm install && cd packages/core && npm install && cd ../dashboard && npm install"
+  },
+  "license": "MIT"
+}

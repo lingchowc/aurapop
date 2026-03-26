@@ -1,0 +1,12 @@
+services:
+  vibecheck:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    volumes:
+      - ./packages:/app/packages
+      - /app/packages/core/node_modules
+      - /app/packages/dashboard/node_modules
+      - /app/node_modules

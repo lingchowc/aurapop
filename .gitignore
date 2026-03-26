@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+.next/
+out/
+build/
+dist/
+data/
+*.log
+*.tsbuildinfo
+.DS_Store
+.turbo/
